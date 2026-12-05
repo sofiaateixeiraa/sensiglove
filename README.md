@@ -106,7 +106,7 @@ It lets you pick the paired HC-06 device, connects over Bluetooth, shows the con
 
 ## Author
 
-Sofia Teixeira
+[Sofia Teixeira](https://github.com/sofiaateixeiraa)
 
 ## References
 
