@@ -19,7 +19,8 @@ A sensor glove that translates Portuguese Sign Language (LGP) into text on an An
   <img src="docs/images/glove-flat.jpg" alt="SensiGlove prototype" width="300">
 </p>
 
-> Final project (_Prova de Aptidão Profissional_) for the vocational course _Técnico de Gestão de Equipamentos Informáticos_ at Agrupamento de Escolas de Ermesinde (school year 2024/2025). Individual project.
+> Final project (*Prova de Aptidão Profissional*, PAP) for the IT Equipment Management Technician vocational course (*Técnico de Gestão de Equipamentos Informáticos*) at Agrupamento de Escolas de Ermesinde (school year 2024/2025).  
+> Developed as an individual project.
 
 ## How it works
 
